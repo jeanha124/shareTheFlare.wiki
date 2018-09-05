@@ -9,7 +9,7 @@
 | password_digest | string | not null |           
 | session_token | string | not null, unique |
 | created_at | datetime | not null |
-| updated_at  | dateime | |
+| updated_at  | datetime | not null |
 
 ``` 
 has_many :photos
@@ -29,8 +29,8 @@ has_many :favorites **bonus**
 | title | string | not null |
 | description | text | null |
 | img_url | string | not null |           
-| created_at | datetime | |
-| updated_at  | dateime | |
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 
 ``` 
 belongs to :owner
