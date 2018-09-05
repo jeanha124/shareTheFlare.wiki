@@ -1,0 +1,135 @@
+**Users**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | not null, unique |
+| username | string | not null |
+| display_name | string | not null |
+| email | string | not null |
+| password_digest | string | not null |           
+| session_token | string | not null, unique |
+| created_at | datetime | not null |
+| updated_at  | dateime | |
+
+``` 
+has_many :photos
+has_many :albums
+has_many :comments
+has_many :tags
+has_many :favorites **bonus**
+```
+
+**Photos**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | not null, unique |
+| owner_id | integer | not null |
+| album_id | integer | not null |
+| title | string | not null |
+| description | text | null |
+| img_url | string | not null |           
+| created_at | datetime | |
+| updated_at  | dateime | |
+
+``` 
+belongs to :owner
+belongs to :album
+has_many :tags
+has_many :favorites **bonus**
+```
+
+                                               
+**Albums**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | not null, unique |
+| user_id | integer | not null |
+| title | string | not null |
+
+
+``` 
+belongs to :user
+has_many :photos
+
+```
+
+
+
+**Comments**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | p-key not null, unique |
+| author_id | integer | f-key not null |
+| parent_comment_id | integer | f-key not null |
+| title | string | not null |
+| body | text | null |         
+| created_at | datetime | |
+| updated_at  | dateime | |
+
+
+``` 
+belongs_to :author
+belongs_to :parent_comment
+has_many :child_comments
+```
+
+ 
+**Tags**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | p-key not null, unique |
+| author_id | integer | f-key not null |
+| photo_id | integer | f-key not null |
+| tagee_id | integer | f-key not null |       
+
+
+``` 
+belongs_to :author
+belongs_to :photo
+belongs_to :tag
+has_many :tags
+
+```
+
+
+
+##Bonus##
+
+**Favorites**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | p-key not null, unique |
+| owner_id | integer | f-key not null |
+| photo_id | integer | f-key not null |
+
+``` 
+belongs_to :owner
+belongs_to :photo
+
+```
+
+
+
+
+
+**Follows**
+
+| Column Name | Data Type | Other |
+| :-------------:| :----------:| :----: |
+| id | integer | p-key not null, unique |
+| follower_id | integer | f-key not null |
+| following_id | integer | f-key not null |
+
+
+``` 
+belongs_to :follower
+belongs_to :following
+has_many :followers
+has_many :followings
+
+```         
