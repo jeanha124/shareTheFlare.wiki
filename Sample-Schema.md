@@ -47,6 +47,8 @@ has_many :favorites **bonus**
 | id | integer | not null, unique |
 | user_id | integer | not null |
 | title | string | not null |
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 
 
 ``` 
@@ -66,9 +68,8 @@ has_many :photos
 | parent_comment_id | integer | f-key not null |
 | title | string | not null |
 | body | text | null |         
-| created_at | datetime | |
-| updated_at  | dateime | |
-
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 
 ``` 
 belongs_to :author
@@ -85,7 +86,8 @@ has_many :child_comments
 | author_id | integer | f-key not null |
 | photo_id | integer | f-key not null |
 | tagee_id | integer | f-key not null |       
-
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 
 ``` 
 belongs_to :author
@@ -106,7 +108,8 @@ has_many :tags
 | id | integer | p-key not null, unique |
 | owner_id | integer | f-key not null |
 | photo_id | integer | f-key not null |
-
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 ``` 
 belongs_to :owner
 belongs_to :photo
@@ -124,7 +127,8 @@ belongs_to :photo
 | id | integer | p-key not null, unique |
 | follower_id | integer | f-key not null |
 | following_id | integer | f-key not null |
-
+| created_at | datetime | not null |
+| updated_at  | datetime | not null |
 
 ``` 
 belongs_to :follower
