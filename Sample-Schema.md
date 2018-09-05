@@ -45,14 +45,14 @@ has_many :favorites **bonus**
 | Column Name | Data Type | Other |
 | :-------------:| :----------:| :----: |
 | id | integer | not null, unique |
-| user_id | integer | not null |
+| owner_id | integer | not null |
 | title | string | not null |
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
 
 ``` 
-belongs to :user
+belongs to :owner
 has_many :photos
 
 ```
