@@ -3,11 +3,11 @@
 | Column Name | Data Type | Other |
 | :-------------:| :----------:| :----: |
 | id | integer | not null, unique |
-| username | string | not null |
+| username | string | not null, index |
 | display_name | string | not null |
 | email | string | not null |
 | password_digest | string | not null |           
-| session_token | string | not null, unique |
+| session_token | string | not null, unique, index |
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
@@ -27,7 +27,7 @@ has_many :favorites **bonus**
 | owner_id | integer | not null |
 | album_id | integer | not null |
 | title | string | not null |
-| description | text | null |
+| description | text | optional |
 | img_url | string | not null |           
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
