@@ -85,7 +85,7 @@ has_many :child_comments
 | id | integer | p-key not null, unique |
 | author_id | integer | f-key not null |
 | photo_id | integer | f-key not null |
-| tagee_id | integer | f-key not null |       
+| tagee_id | integer | f-key optional: true |       
 | created_at | datetime | not null |
 | updated_at  | datetime | not null |
 
