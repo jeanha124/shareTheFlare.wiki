@@ -65,7 +65,7 @@ has_many :photos
 | :-------------:| :----------:| :----: |
 | id | integer | p-key not null, unique |
 | author_id | integer | f-key not null |
-| parent_comment_id | integer | f-key not null |
+| parent_comment_id | integer | f-key optional: true |
 | title | string | not null |
 | body | text | null |         
 | created_at | datetime | not null |
