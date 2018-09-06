@@ -25,7 +25,7 @@ has_many :favorites **bonus**
 | :-------------:| :----------:| :----: |
 | id | integer | not null, unique |
 | owner_id | integer | not null |
-| album_id | integer | not null |
+| album_id | integer | optional: true |
 | title | string | not null |
 | description | text | optional |
 | img_url | string | not null |           
