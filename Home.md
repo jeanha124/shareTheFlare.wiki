@@ -2,3 +2,4 @@ Welcome to the Flickr-clone wiki!
 
 * **[Sample Schema](https://github.com/jeanha124/Flickr-clone/wiki/Sample-Schema)**
 * **[Sample State](https://github.com/jeanha124/Flickr-clone/wiki/Sample-State)**
+* **[Front End Routes](https://github.com/jeanha124/Flickr-clone/wiki/Front-End-Routes)**
