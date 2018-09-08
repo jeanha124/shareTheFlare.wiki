@@ -1,4 +1,4 @@
-Welcome to the Flickr-clone wiki!
+Welcome to the Share-the-Flare wiki!
 
 
 * **[Sample Schema](https://github.com/jeanha124/Flickr-clone/wiki/Sample-Schema)**
