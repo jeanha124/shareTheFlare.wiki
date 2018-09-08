@@ -36,6 +36,7 @@ has_many :favorites **bonus**
 belongs to :owner
 belongs to :album
 has_many :tags
+has_many :comments
 has_many :favorites **bonus**
 ```
 
@@ -57,7 +58,18 @@ has_many :photos
 
 ```
 
+**PhotoAndAlbum** [Joins Table]
+| Column Name | Data Type | Other |
+| :----------:| :-------: | :----:|
+| id | integer | p-key not null, unique |
+| author_id | integer | f-key not null |
+| album_id | integer | f-key not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
+``` 
+
+```
 
 **Comments**
 
@@ -65,7 +77,7 @@ has_many :photos
 | :-------------:| :----------:| :----: |
 | id | integer | p-key not null, unique |
 | author_id | integer | f-key not null |
-| parent_comment_id | integer | f-key optional: true |
+| photo_id | integer | f-key not null |
 | title | string | not null |
 | body | text | null |         
 | created_at | datetime | not null |
@@ -73,8 +85,8 @@ has_many :photos
 
 ``` 
 belongs_to :author
-belongs_to :parent_comment
-has_many :child_comments
+belongs_to :photo
+
 ```
 
  
@@ -83,6 +95,7 @@ has_many :child_comments
 | Column Name | Data Type | Other |
 | :-------------:| :----------:| :----: |
 | id | integer | p-key not null, unique |
+| title | string | not null |
 | author_id | integer | f-key not null |
 | photo_id | integer | f-key not null |
 | tagee_id | integer | f-key optional: true |       
