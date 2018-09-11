@@ -4,7 +4,7 @@
 | :-------------:| :----------:| :----: |
 | id | integer | not null, unique |
 | username | string | not null, index |
-| display_name | string | not null |
+| display_name | string | optional |
 | email | string | not null |
 | password_digest | string | not null |           
 | session_token | string | not null, unique, index |
