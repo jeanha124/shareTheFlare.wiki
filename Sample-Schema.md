@@ -61,6 +61,7 @@ has_many :photos
 ```
 
 **PhotoAndAlbum** [Joins Table]
+
 | Column Name | Data Type | Other |
 | :----------:| :-------: | :----:|
 | id | integer | p-key not null, unique |
