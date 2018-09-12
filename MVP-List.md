@@ -1,6 +1,6 @@
 MVPs
 ----------
-**1. Hosting on Heroku**
+**1. Hosting on Heroku** **:::** (_**9/11/2018**_)
 <br />
 **2. New account creation, login, and guest/demo login**
 <br />
