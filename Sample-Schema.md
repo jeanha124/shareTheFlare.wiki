@@ -3,9 +3,11 @@
 | Column Name | Data Type | Other |
 | :-------------:| :----------:| :----: |
 | id | integer | not null, unique |
-| username | string | not null, index |
-| display_name | string | optional |
 | email | string | not null |
+| first_name | string | not null, index |
+| last_name | string | not null, index |
+| display_name | string | not null |
+| gender | string | optional: true |
 | password_digest | string | not null |           
 | session_token | string | not null, unique, index |
 | created_at | datetime | not null |
