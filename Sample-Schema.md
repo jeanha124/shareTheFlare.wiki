@@ -65,7 +65,7 @@ has_many :photos
 | Column Name | Data Type | Other |
 | :----------:| :-------: | :----:|
 | id | integer | p-key not null, unique |
-| author_id | integer | f-key not null |
+| photo_id | integer | f-key not null |
 | album_id | integer | f-key not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
